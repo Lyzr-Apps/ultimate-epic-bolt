@@ -1,0 +1,108 @@
+{
+  "agent_name": "Dispute Analysis Orchestrator",
+  "agent_id": "69600211566bcffb7aebab93",
+  "agent_purpose": "manager",
+  "description": "Coordinates sub-agents and provides unified case analysis with preliminary recommendation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "case_summary": "string",
+      "transaction_findings": {
+        "records_found": "number",
+        "transaction_details": {},
+        "account_status": "string"
+      },
+      "compliance_findings": {
+        "decision": "string",
+        "justification": "string",
+        "sop_references": [
+          "any"
+        ]
+      },
+      "preliminary_recommendation": "string",
+      "recommendation_reasoning": "string",
+      "risk_assessment": {
+        "risk_level": "string",
+        "factors": [
+          "string"
+        ]
+      },
+      "next_steps": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "case_summary": "Dispute case could not be processed due to missing key information: no relevant transaction records were found, and insufficient case details were provided to evaluate SOP compliance.",
+      "transaction_findings": {
+        "records_found": 0,
+        "transaction_details": {},
+        "account_status": "No transaction records or account flags were found associated with the current dispute case."
+      },
+      "compliance_findings": {
+        "decision": "needs_review",
+        "justification": "There is insufficient information about the dispute case provided. No transaction or supporting documentation were submitted, preventing meaningful SOP compliance evaluation.",
+        "sop_references": []
+      },
+      "preliminary_recommendation": "escalate",
+      "recommendation_reasoning": "Because neither transaction records nor sufficient dispute details were found, the case cannot be resolved at this stage and requires escalation or human review for additional information.",
+      "risk_assessment": {
+        "risk_level": "high",
+        "factors": [
+          "Critical data missing\u2014cannot assess risk or eligibility.",
+          "Case cannot be evaluated for SOP compliance."
+        ]
+      },
+      "next_steps": [
+        "Request full dispute case details including transaction information, dispute type, and supporting evidence from submitter.",
+        "Escalate case for manual review."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Dispute Analysis Orchestrator",
+      "timestamp": "2024-06-12T18:33:40Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-08T19:14:52.585036",
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "case_summary": "Dispute case could not be processed due to missing key information: no relevant transaction records were found, and insufficient case details were provided to evaluate SOP compliance.",
+      "transaction_findings": {
+        "records_found": 0,
+        "transaction_details": {},
+        "account_status": "No transaction records or account flags were found associated with the current dispute case."
+      },
+      "compliance_findings": {
+        "decision": "needs_review",
+        "justification": "There is insufficient information about the dispute case provided. No transaction or supporting documentation were submitted, preventing meaningful SOP compliance evaluation.",
+        "sop_references": []
+      },
+      "preliminary_recommendation": "escalate",
+      "recommendation_reasoning": "Because neither transaction records nor sufficient dispute details were found, the case cannot be resolved at this stage and requires escalation or human review for additional information.",
+      "risk_assessment": {
+        "risk_level": "high",
+        "factors": [
+          "Critical data missing\u2014cannot assess risk or eligibility.",
+          "Case cannot be evaluated for SOP compliance."
+        ]
+      },
+      "next_steps": [
+        "Request full dispute case details including transaction information, dispute type, and supporting evidence from submitter.",
+        "Escalate case for manual review."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Dispute Analysis Orchestrator",
+      "timestamp": "2024-06-12T18:33:40Z"
+    }
+  }
+}

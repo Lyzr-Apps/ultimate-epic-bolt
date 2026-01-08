@@ -1,0 +1,57 @@
+{
+  "agent_name": "Transaction Data Agent",
+  "agent_id": "696001d6c57d451439d497d6",
+  "agent_purpose": "parser",
+  "description": "Retrieves transaction records, payment history, and account flags from database",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "transaction_records": [
+        "any"
+      ],
+      "payment_history": [
+        "any"
+      ],
+      "account_flags": [
+        "any"
+      ],
+      "query_executed": "string",
+      "records_found": "number"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "transaction_records": [],
+      "payment_history": [],
+      "account_flags": [],
+      "query_executed": "-- No specific transaction details provided. No SQL query executed.",
+      "records_found": 0
+    },
+    "metadata": {
+      "agent_name": "Transaction Data Agent",
+      "timestamp": "2024-06-13T13:24:40Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-08T19:13:33.978067",
+  "test_message_used": "Parse this sample text for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "transaction_records": [],
+      "payment_history": [],
+      "account_flags": [],
+      "query_executed": "-- No specific transaction details provided. No SQL query executed.",
+      "records_found": 0
+    },
+    "metadata": {
+      "agent_name": "Transaction Data Agent",
+      "timestamp": "2024-06-13T13:24:40Z"
+    }
+  }
+}

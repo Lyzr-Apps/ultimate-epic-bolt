@@ -1,0 +1,136 @@
+{
+  "agent_name": "SOP Compliance Agent",
+  "agent_id": "696001f25dbd567753c07b79",
+  "agent_purpose": "analyzer",
+  "description": "Evaluates dispute compliance against SOPs and recommends approve/reject decision",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "compliance_decision": "string",
+      "justification": "string",
+      "sop_sections_cited": [
+        "any"
+      ],
+      "eligibility_checks": [
+        {
+          "check_name": "string",
+          "passed": "boolean",
+          "details": "string"
+        }
+      ],
+      "documentation_requirements": [
+        {
+          "requirement": "string",
+          "met": "boolean",
+          "notes": "string"
+        }
+      ],
+      "timeframe_compliance": {
+        "within_limits": "boolean",
+        "days_elapsed": "number",
+        "limit_days": "number"
+      },
+      "risk_factors": [
+        "string"
+      ],
+      "confidence_score": "number"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "compliance_decision": "needs_review",
+      "justification": "Insufficient case-specific data provided. No details about dispute type, timeframes, associated documentation, or transaction context are available for SOP compliance evaluation.",
+      "sop_sections_cited": [],
+      "eligibility_checks": [
+        {
+          "check_name": "Dispute type validity",
+          "passed": false,
+          "details": "Dispute type not specified"
+        },
+        {
+          "check_name": "Receipt of supporting documentation",
+          "passed": false,
+          "details": "No documentation submitted or referenced"
+        },
+        {
+          "check_name": "Timeframe adherence",
+          "passed": false,
+          "details": "No transaction or dispute dates provided"
+        }
+      ],
+      "documentation_requirements": [
+        {
+          "requirement": "Required supporting documents per SOP",
+          "met": false,
+          "notes": "Cannot evaluate without documentation details"
+        }
+      ],
+      "timeframe_compliance": {
+        "within_limits": false,
+        "days_elapsed": 0,
+        "limit_days": 0
+      },
+      "risk_factors": [
+        "Unable to verify eligibility or compliance due to missing data"
+      ],
+      "confidence_score": 0.1
+    },
+    "metadata": {
+      "agent_name": "SOP Compliance Agent",
+      "timestamp": "2024-06-17T02:36:42Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-08T19:14:07.650275",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "compliance_decision": "needs_review",
+      "justification": "Insufficient case-specific data provided. No details about dispute type, timeframes, associated documentation, or transaction context are available for SOP compliance evaluation.",
+      "sop_sections_cited": [],
+      "eligibility_checks": [
+        {
+          "check_name": "Dispute type validity",
+          "passed": false,
+          "details": "Dispute type not specified"
+        },
+        {
+          "check_name": "Receipt of supporting documentation",
+          "passed": false,
+          "details": "No documentation submitted or referenced"
+        },
+        {
+          "check_name": "Timeframe adherence",
+          "passed": false,
+          "details": "No transaction or dispute dates provided"
+        }
+      ],
+      "documentation_requirements": [
+        {
+          "requirement": "Required supporting documents per SOP",
+          "met": false,
+          "notes": "Cannot evaluate without documentation details"
+        }
+      ],
+      "timeframe_compliance": {
+        "within_limits": false,
+        "days_elapsed": 0,
+        "limit_days": 0
+      },
+      "risk_factors": [
+        "Unable to verify eligibility or compliance due to missing data"
+      ],
+      "confidence_score": 0.1
+    },
+    "metadata": {
+      "agent_name": "SOP Compliance Agent",
+      "timestamp": "2024-06-17T02:36:42Z"
+    }
+  }
+}

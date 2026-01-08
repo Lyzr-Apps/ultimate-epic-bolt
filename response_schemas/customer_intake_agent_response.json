@@ -1,0 +1,119 @@
+{
+  "agent_name": "Customer Intake Agent",
+  "agent_id": "6960023c5e0239738a83676e",
+  "agent_purpose": "assistant",
+  "description": "Conducts customer interview and generates structured case summary with dispute details",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "case_summary": "string",
+      "transaction_details": {
+        "transaction_date": "string",
+        "transaction_amount": "number",
+        "merchant_name": "string",
+        "card_last_four": "string"
+      },
+      "dispute_details": {
+        "dispute_reason": "string",
+        "dispute_category": "string",
+        "customer_narrative": "string",
+        "supporting_evidence": [
+          "string"
+        ]
+      },
+      "customer_info": {
+        "customer_name": "string",
+        "contact_email": "string",
+        "contact_phone": "string"
+      },
+      "intake_status": "string",
+      "missing_information": [
+        "any"
+      ],
+      "next_actions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "case_summary": "Customer is disputing a transaction made on 2024-05-10 at Electronics Depot for $299.99. The customer states they did not authorize this purchase and believes it may be fraudulent. The last four digits of the credit card used are 4321.",
+      "transaction_details": {
+        "transaction_date": "2024-05-10",
+        "transaction_amount": 299.99,
+        "merchant_name": "Electronics Depot",
+        "card_last_four": "4321"
+      },
+      "dispute_details": {
+        "dispute_reason": "Customer did not authorize the transaction and suspects fraud.",
+        "dispute_category": "fraud",
+        "customer_narrative": "I noticed a charge from Electronics Depot on my statement. I did not make or authorize this purchase. I am concerned that my card information was used without my permission.",
+        "supporting_evidence": [
+          "Screenshot of statement with unauthorized charge",
+          "Police report filed regarding unauthorized use"
+        ]
+      },
+      "customer_info": {
+        "customer_name": "Alex Johnson",
+        "contact_email": "alex.johnson@email.com",
+        "contact_phone": "555-123-4567"
+      },
+      "intake_status": "complete",
+      "missing_information": [],
+      "next_actions": [
+        "Escalate to fraud investigation team",
+        "Block card to prevent further unauthorized transactions",
+        "Send confirmation email to customer"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Intake Agent",
+      "timestamp": "2024-06-13T14:23:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-08T19:15:17.600240",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "case_summary": "Customer is disputing a transaction made on 2024-05-10 at Electronics Depot for $299.99. The customer states they did not authorize this purchase and believes it may be fraudulent. The last four digits of the credit card used are 4321.",
+      "transaction_details": {
+        "transaction_date": "2024-05-10",
+        "transaction_amount": 299.99,
+        "merchant_name": "Electronics Depot",
+        "card_last_four": "4321"
+      },
+      "dispute_details": {
+        "dispute_reason": "Customer did not authorize the transaction and suspects fraud.",
+        "dispute_category": "fraud",
+        "customer_narrative": "I noticed a charge from Electronics Depot on my statement. I did not make or authorize this purchase. I am concerned that my card information was used without my permission.",
+        "supporting_evidence": [
+          "Screenshot of statement with unauthorized charge",
+          "Police report filed regarding unauthorized use"
+        ]
+      },
+      "customer_info": {
+        "customer_name": "Alex Johnson",
+        "contact_email": "alex.johnson@email.com",
+        "contact_phone": "555-123-4567"
+      },
+      "intake_status": "complete",
+      "missing_information": [],
+      "next_actions": [
+        "Escalate to fraud investigation team",
+        "Block card to prevent further unauthorized transactions",
+        "Send confirmation email to customer"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Intake Agent",
+      "timestamp": "2024-06-13T14:23:00Z"
+    }
+  }
+}
